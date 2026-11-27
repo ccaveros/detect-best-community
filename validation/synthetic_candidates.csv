@@ -1,0 +1,199 @@
+"algorithm","status","modularity","num_communities","warnings","error","scenario","replicate","adjusted_rand"
+"Edge Betweenness","ok",0.496055242110484,2,"","","strong_two",1,1
+"Fast Greedy","ok",0.496055242110484,2,"","","strong_two",1,1
+"Infomap","ok",0.496055242110484,2,"","","strong_two",1,1
+"Louvain","ok",0.496055242110484,2,"","","strong_two",1,1
+"Leading Eigenvector","ok",0.496055242110484,2,"","","strong_two",1,1
+"Walktrap","ok",0.496055242110484,2,"","","strong_two",1,1
+"Edge Betweenness","ok",0.476440576230492,2,"","","strong_two",2,1
+"Fast Greedy","ok",0.476440576230492,2,"","","strong_two",2,1
+"Infomap","ok",0.476440576230492,2,"","","strong_two",2,1
+"Louvain","ok",0.476440576230492,2,"","","strong_two",2,1
+"Leading Eigenvector","ok",0.476440576230492,2,"","","strong_two",2,1
+"Walktrap","ok",0.476440576230492,2,"","","strong_two",2,1
+"Edge Betweenness","ok",0.491693339429965,2,"","","strong_two",3,1
+"Fast Greedy","ok",0.491693339429965,2,"","","strong_two",3,1
+"Infomap","ok",0.491693339429965,2,"","","strong_two",3,1
+"Louvain","ok",0.491693339429965,2,"","","strong_two",3,1
+"Leading Eigenvector","ok",0.491693339429965,2,"","","strong_two",3,1
+"Walktrap","ok",0.491693339429965,2,"","","strong_two",3,1
+"Edge Betweenness","ok",0.487919549684683,2,"","","strong_two",4,1
+"Fast Greedy","ok",0.487919549684683,2,"","","strong_two",4,1
+"Infomap","ok",0.487919549684683,2,"","","strong_two",4,1
+"Louvain","ok",0.487919549684683,2,"","","strong_two",4,1
+"Leading Eigenvector","ok",0.487919549684683,2,"","","strong_two",4,1
+"Walktrap","ok",0.487919549684683,2,"","","strong_two",4,1
+"Edge Betweenness","ok",0.482848,2,"","","strong_two",5,1
+"Fast Greedy","ok",0.482848,2,"","","strong_two",5,1
+"Infomap","ok",0.482848,2,"","","strong_two",5,1
+"Louvain","ok",0.482848,2,"","","strong_two",5,1
+"Leading Eigenvector","ok",0.482848,2,"","","strong_two",5,1
+"Walktrap","ok",0.482848,2,"","","strong_two",5,1
+"Edge Betweenness","ok",0.63592016298569,3,"","","strong_three",1,1
+"Fast Greedy","ok",0.63592016298569,3,"","","strong_three",1,1
+"Infomap","ok",0.63592016298569,3,"","","strong_three",1,1
+"Louvain","ok",0.63592016298569,3,"","","strong_three",1,1
+"Leading Eigenvector","ok",0.63592016298569,3,"","","strong_three",1,1
+"Walktrap","ok",0.63592016298569,3,"","","strong_three",1,1
+"Edge Betweenness","ok",0.622281656804734,3,"","","strong_three",2,1
+"Fast Greedy","ok",0.622281656804734,3,"","","strong_three",2,1
+"Infomap","ok",0.622281656804734,3,"","","strong_three",2,1
+"Louvain","ok",0.622281656804734,3,"","","strong_three",2,1
+"Leading Eigenvector","ok",0.622281656804734,3,"","","strong_three",2,1
+"Walktrap","ok",0.622281656804734,3,"","","strong_three",2,1
+"Edge Betweenness","ok",0.618462553740744,3,"","","strong_three",3,1
+"Fast Greedy","ok",0.618462553740744,3,"","","strong_three",3,1
+"Infomap","ok",0.618462553740744,3,"","","strong_three",3,1
+"Louvain","ok",0.618462553740744,3,"","","strong_three",3,1
+"Leading Eigenvector","ok",0.540682834988015,4,"","","strong_three",3,0.870044052863436
+"Walktrap","ok",0.618462553740744,3,"","","strong_three",3,1
+"Edge Betweenness","ok",0.632394742704389,3,"","","strong_three",4,1
+"Fast Greedy","ok",0.632394742704389,3,"","","strong_three",4,1
+"Infomap","ok",0.632394742704389,3,"","","strong_three",4,1
+"Louvain","ok",0.632394742704389,3,"","","strong_three",4,1
+"Leading Eigenvector","ok",0.632394742704389,3,"","","strong_three",4,1
+"Walktrap","ok",0.632394742704389,3,"","","strong_three",4,1
+"Edge Betweenness","ok",0.639267392085743,3,"","","strong_three",5,1
+"Fast Greedy","ok",0.639267392085743,3,"","","strong_three",5,1
+"Infomap","ok",0.639267392085743,3,"","","strong_three",5,1
+"Louvain","ok",0.639267392085743,3,"","","strong_three",5,1
+"Leading Eigenvector","ok",0.639267392085743,3,"","","strong_three",5,1
+"Walktrap","ok",0.639267392085743,3,"","","strong_three",5,1
+"Edge Betweenness","ok",0.585953412392345,3,"","","directed_three",1,1
+"Fast Greedy","ok",0.585953412392345,3,"","","directed_three",1,1
+"Infomap","ok",0.585953412392345,3,"","","directed_three",1,1
+"Louvain","ok",0.585953412392345,3,"","","directed_three",1,1
+"Leading Eigenvector","ok",0.585953412392345,3,"","","directed_three",1,1
+"Walktrap","ok",0.585953412392345,3,"","","directed_three",1,1
+"Edge Betweenness","ok",0.585848584756403,3,"","","directed_three",2,1
+"Fast Greedy","ok",0.563925833682083,3,"","","directed_three",2,0.949562701387518
+"Infomap","ok",0.585848584756403,3,"","","directed_three",2,1
+"Louvain","ok",0.585848584756403,3,"","","directed_three",2,1
+"Leading Eigenvector","ok",0.585848584756403,3,"","","directed_three",2,1
+"Walktrap","ok",0.585848584756402,3,"","","directed_three",2,1
+"Edge Betweenness","ok",0.565650869152487,3,"","","directed_three",3,1
+"Fast Greedy","ok",0.565650869152487,3,"","","directed_three",3,1
+"Infomap","ok",0.565650869152487,3,"","","directed_three",3,1
+"Louvain","ok",0.565650869152487,3,"","","directed_three",3,1
+"Leading Eigenvector","ok",0.539612020128816,3,"","","directed_three",3,0.949562701387518
+"Walktrap","ok",0.565650869152487,3,"","","directed_three",3,1
+"Edge Betweenness","ok",0.563680586429007,3,"","","directed_three",4,1
+"Fast Greedy","ok",0.563680586429007,3,"","","directed_three",4,1
+"Infomap","ok",0.563680586429007,3,"","","directed_three",4,1
+"Louvain","ok",0.563680586429007,3,"","","directed_three",4,1
+"Leading Eigenvector","ok",0.462872592301569,4,"","","directed_three",4,0.864367816091954
+"Walktrap","ok",0.563680586429007,3,"","","directed_three",4,1
+"Edge Betweenness","ok",0.589821661591997,3,"","","directed_three",5,1
+"Fast Greedy","ok",0.589821661591997,3,"","","directed_three",5,1
+"Infomap","ok",0.589821661591997,3,"","","directed_three",5,1
+"Louvain","ok",0.589821661591997,3,"","","directed_three",5,1
+"Leading Eigenvector","ok",0.589821661591997,3,"","","directed_three",5,1
+"Walktrap","ok",0.589821661591997,3,"","","directed_three",5,1
+"Edge Betweenness","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Fast Greedy","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Infomap","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Louvain","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Leading Eigenvector","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Walktrap","ok",0.650001846627093,3,"","","weighted_three",1,1
+"Edge Betweenness","ok",0.638258333958289,3,"","","weighted_three",2,1
+"Fast Greedy","ok",0.638258333958289,3,"","","weighted_three",2,1
+"Infomap","ok",0.638258333958289,3,"","","weighted_three",2,1
+"Louvain","ok",0.638258333958289,3,"","","weighted_three",2,1
+"Leading Eigenvector","ok",0.613033416129803,4,"","","weighted_three",2,0.952635804120952
+"Walktrap","ok",0.638258333958289,3,"","","weighted_three",2,1
+"Edge Betweenness","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Fast Greedy","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Infomap","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Louvain","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Leading Eigenvector","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Walktrap","ok",0.633894035147289,3,"","","weighted_three",3,1
+"Edge Betweenness","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Fast Greedy","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Infomap","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Louvain","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Leading Eigenvector","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Walktrap","ok",0.634891437974377,3,"","","weighted_three",4,1
+"Edge Betweenness","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Fast Greedy","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Infomap","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Louvain","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Leading Eigenvector","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Walktrap","ok",0.632906227876217,3,"","","weighted_three",5,1
+"Edge Betweenness","ok",0.639868153010412,4,"","","sparse_three",1,0.949708473531451
+"Fast Greedy","ok",0.628833748302399,4,"","","sparse_three",1,0.885198138937911
+"Infomap","ok",0.616313942960616,8,"","","sparse_three",1,0.740428400445734
+"Louvain","ok",0.639981326392033,4,"","","sparse_three",1,0.917149772410649
+"Leading Eigenvector","ok",0.639868153010412,4,"","","sparse_three",1,0.949708473531451
+"Walktrap","ok",0.640292553191489,5,"","","sparse_three",1,0.847650900663647
+"Edge Betweenness","ok",0.62602245687091,10,"","","sparse_three",2,0.735595631616386
+"Fast Greedy","ok",0.628773795359905,8,"","","sparse_three",2,0.683551761699562
+"Infomap","ok",0.620538370017847,12,"","","sparse_three",2,0.562437262329555
+"Louvain","ok",0.608993902439024,8,"","","sparse_three",2,0.605154155073205
+"Leading Eigenvector","ok",0.585087001784652,8,"","","sparse_three",2,0.642655288192501
+"Walktrap","ok",0.630112284354551,9,"","","sparse_three",2,0.725704475409723
+"Edge Betweenness","ok",0.616038825255142,4,"","","sparse_three",3,0.983423356304712
+"Fast Greedy","ok",0.605177741019319,4,"","","sparse_three",3,0.950270068914136
+"Infomap","ok",0.591226865578478,8,"","","sparse_three",3,0.682519307552107
+"Louvain","ok",0.605052900970631,4,"","","sparse_three",3,0.950270068914136
+"Leading Eigenvector","ok",0.560001248400487,5,"","","sparse_three",3,0.84612188551286
+"Walktrap","ok",0.616038825255142,4,"","","sparse_three",3,0.983423356304712
+"Edge Betweenness","ok",0.611219842673793,7,"","","sparse_three",4,0.831530557057869
+"Fast Greedy","ok",0.60578117354812,7,"","","sparse_three",4,0.723623701160495
+"Infomap","ok",0.591629342466785,11,"","","sparse_three",4,0.557970907697522
+"Louvain","ok",0.5965975384847,6,"","","sparse_three",4,0.797921368815126
+"Leading Eigenvector","ok",0.60841582295156,6,"","","sparse_three",4,0.830256056486629
+"Walktrap","ok",0.597350295457112,5,"","","sparse_three",4,0.901231063050043
+"Edge Betweenness","ok",0.645713187235678,6,"","","sparse_three",5,0.886694141117178
+"Fast Greedy","ok",0.645243282498184,6,"","","sparse_three",5,0.900142559201669
+"Infomap","ok",0.629907300610876,12,"","","sparse_three",5,0.526083151633812
+"Louvain","ok",0.646033576829424,7,"","","sparse_three",5,0.789589581475778
+"Leading Eigenvector","ok",0.639818018710752,6,"","","sparse_three",5,0.901193772530171
+"Walktrap","ok",0.639369473279508,7,"","","sparse_three",5,0.837257814305047
+"Edge Betweenness","ok",0.28044015750435,11,"","","random_control",1,
+"Fast Greedy","ok",0.317664295961662,5,"","","random_control",1,
+"Infomap","ok",0,1,"","","random_control",1,
+"Louvain","ok",0.328958212508776,6,"","","random_control",1,
+"Leading Eigenvector","ok",0.302570129116938,5,"","","random_control",1,
+"Walktrap","ok",0.280089130368426,9,"","","random_control",1,
+"Edge Betweenness","ok",0.293545915924543,12,"","","random_control",2,
+"Fast Greedy","ok",0.324874716716142,5,"","","random_control",2,
+"Infomap","ok",0,1,"","","random_control",2,
+"Louvain","ok",0.341424877908647,6,"","","random_control",2,
+"Leading Eigenvector","ok",0.310495068466916,5,"","","random_control",2,
+"Walktrap","ok",0.312601742794216,9,"","","random_control",2,
+"Edge Betweenness","ok",0.317038526604743,12,"","","random_control",3,
+"Fast Greedy","ok",0.322704203772862,6,"","","random_control",3,
+"Infomap","ok",0,1,"","","random_control",3,
+"Louvain","ok",0.351048549267452,6,"","","random_control",3,
+"Leading Eigenvector","ok",0.29744007149925,5,"","","random_control",3,
+"Walktrap","ok",0.333046059561429,6,"","","random_control",3,
+"Edge Betweenness","ok",0.308881365206388,9,"","","random_control",4,
+"Fast Greedy","ok",0.358794158886495,4,"","","random_control",4,
+"Infomap","ok",0.0542560103963614,3,"","","random_control",4,
+"Louvain","ok",0.35556239526692,7,"","","random_control",4,
+"Leading Eigenvector","ok",0.337625252214357,5,"","","random_control",4,
+"Walktrap","ok",0.300519818063678,8,"","","random_control",4,
+"Edge Betweenness","ok",0.23840307062953,15,"","","random_control",5,
+"Fast Greedy","ok",0.30460089391682,5,"","","random_control",5,
+"Infomap","ok",0,1,"","","random_control",5,
+"Louvain","ok",0.321456528875533,5,"","","random_control",5,
+"Leading Eigenvector","ok",0.311747178101563,4,"","","random_control",5,
+"Walktrap","ok",0.287732633014318,9,"","","random_control",5,
+"Edge Betweenness","ok",0.733849879972565,4,"","","larger_four",1,1
+"Fast Greedy","ok",0.733849879972565,4,"","","larger_four",1,1
+"Infomap","ok",0.733849879972565,4,"","","larger_four",1,1
+"Louvain","ok",0.733849879972565,4,"","","larger_four",1,1
+"Leading Eigenvector","ok",0.733849879972565,4,"","","larger_four",1,1
+"Walktrap","ok",0.733849879972565,4,"","","larger_four",1,1
+"Edge Betweenness","ok",0.732564199502516,4,"","","larger_four",2,1
+"Fast Greedy","ok",0.732564199502516,4,"","","larger_four",2,1
+"Infomap","ok",0.732564199502516,4,"","","larger_four",2,1
+"Louvain","ok",0.732564199502516,4,"","","larger_four",2,1
+"Leading Eigenvector","ok",0.720317888235627,4,"","","larger_four",2,0.966535367444983
+"Walktrap","ok",0.732564199502516,4,"","","larger_four",2,1
+"Edge Betweenness","ok",0.72247756271184,4,"","","larger_four",3,1
+"Fast Greedy","ok",0.72247756271184,4,"","","larger_four",3,1
+"Infomap","ok",0.72247756271184,4,"","","larger_four",3,1
+"Louvain","ok",0.72247756271184,4,"","","larger_four",3,1
+"Leading Eigenvector","ok",0.72247756271184,4,"","","larger_four",3,1
+"Walktrap","ok",0.72247756271184,4,"","","larger_four",3,1

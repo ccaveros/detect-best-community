@@ -32,6 +32,10 @@ result$memberships  # every successful candidate partition
 Only igraph is required. It does not need to be attached with `library()`.
 The function uses qualified calls and the current `as_undirected()` name.
 See [VALIDATION.md](VALIDATION.md) for the versions actually tested.
+See the [synthetic network results](validation/SYNTHETIC_RESULTS.md) for a
+further 33 generated networks and 30 small-graph stress cases. The selected
+partitions recovered all clear planted groups exactly; sparse and random
+controls illustrate the limits of ranking by modularity.
 
 ## Arguments
 
@@ -156,6 +160,7 @@ From the repository root:
 ```sh
 Rscript --vanilla tests/run_tests.R
 Rscript --vanilla examples/example.R
+Rscript --vanilla tests/synthetic_validation.R
 ```
 
 The examples and tests use synthetic graphs and igraph's public example

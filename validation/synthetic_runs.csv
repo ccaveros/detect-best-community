@@ -1,0 +1,34 @@
+"scenario","label","replicate","vertices","edges","planted_groups","best_algorithm","selected_groups","modularity","adjusted_rand","elapsed_seconds","successful_algorithms","failed_algorithms","algorithms_with_warnings"
+"strong_two","Two clear groups",1,40,254,2,"Edge Betweenness",2,0.496055242110484,1,0.37,6,0,0
+"strong_two","Two clear groups",2,40,238,2,"Edge Betweenness",2,0.476440576230492,1,0.0500000000000003,6,0,0
+"strong_two","Two clear groups",3,40,243,2,"Edge Betweenness",2,0.491693339429965,1,0.0500000000000003,6,0,0
+"strong_two","Two clear groups",4,40,249,2,"Edge Betweenness",2,0.487919549684683,1,0.04,6,0,0
+"strong_two","Two clear groups",5,40,250,2,"Edge Betweenness",2,0.482848,1,0.0499999999999998,6,0,0
+"strong_three","Three clear groups",1,60,351,3,"Edge Betweenness",3,0.63592016298569,1,0.0900000000000003,6,0,0
+"strong_three","Three clear groups",2,60,325,3,"Walktrap",3,0.622281656804734,1,0.1,6,0,0
+"strong_three","Three clear groups",3,60,321,3,"Edge Betweenness",3,0.618462553740744,1,0.1,6,0,0
+"strong_three","Three clear groups",4,60,335,3,"Edge Betweenness",3,0.632394742704389,1,0.0800000000000001,6,0,0
+"strong_three","Three clear groups",5,60,303,3,"Edge Betweenness",3,0.639267392085743,1,0.0800000000000001,6,0,0
+"directed_three","Three directed groups",1,60,622,3,"Edge Betweenness",3,0.585953412392345,1,0.13,6,0,0
+"directed_three","Three directed groups",2,60,626,3,"Edge Betweenness",3,0.585848584756403,1,0.13,6,0,0
+"directed_three","Three directed groups",3,60,626,3,"Edge Betweenness",3,0.565650869152487,1,0.13,6,0,0
+"directed_three","Three directed groups",4,60,622,3,"Walktrap",3,0.563680586429007,1,0.11,6,0,0
+"directed_three","Three directed groups",5,60,627,3,"Edge Betweenness",3,0.589821661591997,1,0.12,6,0,0
+"weighted_three","Three weighted groups",1,60,248,3,"Edge Betweenness",3,0.650001846627093,1,0.149999999999999,6,0,0
+"weighted_three","Three weighted groups",2,60,246,3,"Edge Betweenness",3,0.638258333958289,1,0.14,6,0,0
+"weighted_three","Three weighted groups",3,60,252,3,"Edge Betweenness",3,0.633894035147289,1,0.159999999999999,6,0,0
+"weighted_three","Three weighted groups",4,60,282,3,"Edge Betweenness",3,0.634891437974377,1,0.19,6,0,0
+"weighted_three","Three weighted groups",5,60,254,3,"Edge Betweenness",3,0.632906227876217,1,0.159999999999999,6,0,0
+"sparse_three","Three sparse groups",1,90,188,3,"Walktrap",5,0.640292553191489,0.847650900663647,0.100000000000001,6,0,0
+"sparse_three","Three sparse groups",2,90,164,3,"Walktrap",9,0.630112284354551,0.725704475409723,0.109999999999999,6,0,0
+"sparse_three","Three sparse groups",3,90,179,3,"Edge Betweenness",4,0.616038825255142,0.983423356304712,0.130000000000001,6,0,0
+"sparse_three","Three sparse groups",4,90,163,3,"Edge Betweenness",7,0.611219842673793,0.831530557057869,0.0899999999999999,6,0,0
+"sparse_three","Three sparse groups",5,90,153,3,"Louvain",7,0.646033576829424,0.789589581475778,0.0899999999999999,6,0,0
+"random_control","Random graph control",1,60,181,,"Louvain",6,0.328958212508776,,0.0899999999999999,6,0,0
+"random_control","Random graph control",2,60,177,,"Louvain",6,0.341424877908647,,0.0999999999999996,6,0,0
+"random_control","Random graph control",3,60,177,,"Louvain",6,0.351048549267452,,0.109999999999999,6,0,0
+"random_control","Random graph control",4,60,171,,"Fast Greedy",4,0.358794158886495,,0.0800000000000001,6,0,0
+"random_control","Random graph control",5,60,199,,"Louvain",5,0.321456528875533,,0.109999999999999,6,0,0
+"larger_four","Four larger groups",1,240,1080,4,"Edge Betweenness",4,0.733849879972565,1,2.1,6,0,0
+"larger_four","Four larger groups",2,240,1064,4,"Edge Betweenness",4,0.732564199502516,1,2.08,6,0,0
+"larger_four","Four larger groups",3,240,1133,4,"Edge Betweenness",4,0.72247756271184,1,2.37,6,0,0

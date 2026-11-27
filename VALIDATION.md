@@ -30,10 +30,35 @@ algorithms recover the two-clique example and have the same modularity.
 The reported winner follows the documented tie rule, which is why the label
 alone should not be interpreted as evidence that one method is superior.
 
+## Additional synthetic validation: November 27, 2026
+
+`Rscript --vanilla tests/synthetic_validation.R` passes end-to-end audits
+on 33 generated networks and 30 small-graph stress cases. All six default
+algorithms were requested for every graph. There were no unexpected total
+failures or recorded individual algorithm failures; nine edgeless stress
+graphs returned the documented NA summary.
+
+- Clear two-, three-, and four-group scenarios recovered the known groups
+  exactly across all 23 repetitions, including directed and weighted cases
+  and three 240-vertex networks.
+- Sparse three-group networks returned 4-9 groups, with mean adjusted Rand
+  index 0.836 across five repetitions.
+- Random controls without planted groups still returned 4-6 groups, showing
+  that the function does not test whether meaningful communities exist.
+- Every successful candidate's modularity was independently recomputed
+  directly from its adjacency matrix, including the directed null model.
+- Complete six-method calls on the 240-vertex examples averaged 2.18 seconds
+  on this computer; this is a small timing check rather than a large-network
+  scalability benchmark.
+
+The [full report](validation/SYNTHETIC_RESULTS.md), per-network results,
+per-method diagnostics, and stress-case outcomes are in `validation/`.
+
 ## Scope
 
-These are implementation checks on synthetic graphs and a runnable example.
-They do not benchmark large networks, establish scientific validity for a
-particular dataset, quantify stability across random seeds, or establish
-that maximizing modularity is the right criterion for a research question.
+These are implementation and recovery checks on synthetic graphs and a
+runnable example. They do not establish scientific validity for a particular
+dataset, quantify partition stability on a fixed graph across algorithm seeds,
+or establish that maximizing modularity is the right criterion for a research
+question. Timing checks cover graphs up to 240 vertices, not large networks.
 No research data or email contents are included.
