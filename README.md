@@ -2,15 +2,7 @@
 
 `detect_best_community()` runs up to six igraph community detection methods
 and selects the returned partition with the highest modularity **on the same
-cleaned graph**. It preserves the three summary fields in Cecilia
-Cavero-Sanchez's original 2025 function, while adding reproducibility and
-optional diagnostics.
-
-This is a comparison of candidate partitions under one criterion. A higher
-modularity score does not establish that an algorithm is generally better,
-recover the true groups, select the number of blocks in an SBM, or measure
-structural equivalence. Infomap, for example, optimizes the map equation;
-this function evaluates its resulting partition using modularity.
+cleaned graph**. T
 
 ## Quick start
 
