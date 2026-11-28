@@ -21,9 +21,9 @@ result$membership   # selected partition, in input vertex order
 result$memberships  # every successful candidate partition
 ```
 
-Only igraph is required. It does not need to be attached with `library()`.
+Only igraph is required but it does not need to be attached with `library()`.
 The function uses qualified calls and the current `as_undirected()` name.
-See [VALIDATION.md](VALIDATION.md) for the versions actually tested.
+See [VALIDATION.md](VALIDATION.md) for tested versions.
 See the [synthetic network results](validation/SYNTHETIC_RESULTS.md) for a
 further 33 generated networks and 30 small-graph stress cases. The selected
 partitions recovered all clear planted groups exactly; sparse and random
@@ -49,29 +49,19 @@ Candidate names, in the default tie-breaking order:
 5. `"Leading Eigenvector"`
 6. `"Walktrap"`
 
-Each algorithm is run once per call; Infomap uses igraph's default internal
-trials. A seed makes that call reproducible, not an assessment of stability
-across seeds or graphs. Exact ties go to the first requested algorithm;
-inspect all scores before attributing meaning to that label. Near-equal
-floating-point scores are not treated as exact ties.
+Each algorithm is run once per call and Infomap uses igraph's default internal
+trials.
 
 ## Graph and weight handling
 
-Self-loops are always removed. Isolated vertices and input vertex order are
-retained. Parallel edges are collapsed: binary analysis retains a single
-tie, while weighted analysis sums positive strengths. Under
-`directed = "collapse"`, reciprocal directed edges are combined in the same
-way. The function does not modify the input graph.
-
-Weights must be finite, strictly positive connection strengths. Missing,
-zero, negative, or nonnumeric weights produce an explicit warning and an
-NA summary. To analyze the corresponding binary graph, request
-`weights = NA`; signed-weight community detection is outside this function's
-scope. Non-weight edge attributes are omitted from the analysis copy.
-Vertex attributes are preserved, but Infomap receives uniform vertex
-weights so a vertex attribute called `weight` cannot silently change its
-teleportation probabilities.
-
+- Self-loops are always removed.
+- Isolated vertices and input vertex order are retained.
+- Parallel edges are collapsed.
+- Weights must be finite and strictly positive.
+- Missing, zero, negative, or nonnumeric weights produce an explicit warning and an NA summary. To analyze the corresponding binary graph, request `weights = NA`; signed-weight community detection is outside this function's scope.
+- Non-weight edge attributes are omitted from the analysis.
+- Vertex attributes are preserved.
+  
 With directed input and the default `directed = "preserve"`:
 
 | Method | Graph used to obtain its partition |
@@ -80,17 +70,10 @@ With directed input and the default `directed = "preserve"`:
 | Fast Greedy, Louvain, Leading Eigenvector, Walktrap | Collapsed undirected projection |
 
 **All resulting partitions are rescored on the cleaned directed graph using
-directed modularity, the same edge strengths, and resolution 1.** An
-undirected-only algorithm therefore supplies a candidate partition; it is
-not being represented as a directed optimizer. With undirected input or
+directed modularity, the same edge strengths, and resolution 1.** With undirected input or
 `directed = "collapse"`, all candidates use undirected modularity instead.
 
-For weighted Edge Betweenness, reciprocal strengths are used as distances
-to build the hierarchy. All admissible cuts of that hierarchy are then
-evaluated with the common strength-based modularity, and its highest-scoring
-cut is retained. This avoids using inverse-strength modularity to choose
-the partition. Edge Betweenness, particularly this cut search, can be
-expensive on large graphs; choose a subset when appropriate:
+Edge Betweenness can be expensive on large graphs; choose a subset when appropriate:
 
 ```r
 detect_best_community(g, algorithms = c("Louvain", "Infomap", "Walktrap"))
@@ -115,18 +98,11 @@ list(best_algorithm = "...", best_modularity = 0.0, num_communities = 1L)
   igraph version.
 - `error`: a graph-level or total-failure message; `NULL` on a usable result.
 
-An individual algorithm failure is recorded and does not discard other
-results. Invalid graph data, empty/edgeless cleaned graphs, or failure of all
-algorithms produce typed NA summary fields and a warning. Modularity on an
-edgeless graph is undefined; the function does not invent a best partition.
-Invalid control arguments (such as a misspelled algorithm) raise an error.
-Warnings from successful fits remain in `scores$warnings` when detailed
-output is requested.
+Invalid graph data, empty/edgeless cleaned graphs, or failure of all algorithms produce typed NA summary fields and a warning. Modularity on an edgeless graph is undefined.
 
 ## Apply it to your own list of networks
 
-Replace `inet_list_sudan` with your list. This avoids the unused initialization
-and mixed vector/list construction in the original email example:
+Replace `inet_list_sudan` with your list:
 
 ```r
 sdn_results_d <- do.call(rbind, lapply(seq_along(inet_list_sudan), function(i) {
@@ -155,20 +131,8 @@ Rscript --vanilla examples/example.R
 Rscript --vanilla tests/synthetic_validation.R
 ```
 
-The examples and tests use synthetic graphs and igraph's public example
-network. They contain no research data or email contents.
+The examples and tests use synthetic graphs and igraph's public example network. 
 
-## Changes from the original function
-
-- Replaced duplicated error handlers and out-of-scope logging variables.
-- Isolated errors by algorithm instead of abandoning the entire comparison.
-- Removed loops even when there are no parallel edges.
-- Made edge aggregation and direction handling explicit.
-- Recomputed comparable modularity scores instead of mixing cached scores
-  from directed and undirected fits.
-- Made strength/distance conventions explicit for weighted methods.
-- Added a reproducible seed, typed failure results, and optional partitions
-  and diagnostics.
 
 ## Documentation used
 
