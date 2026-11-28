@@ -2,7 +2,7 @@
 
 `detect_best_community()` runs up to six igraph community detection methods
 and selects the returned partition with the highest modularity **on the same
-cleaned graph**. T
+cleaned graph**.
 
 ## Quick start
 
